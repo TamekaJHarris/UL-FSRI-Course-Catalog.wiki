@@ -8,4 +8,4 @@ We needed a place where we could store pertinent information regarding UL FSRI c
 
 All these questions are addressed by using the database, all the way down to which grant a course under, or the author, SMEs and contributors of that course.
 
-- by TJH, rev031418
+\- by TJH, rev031418\
