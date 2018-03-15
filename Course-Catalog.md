@@ -1,5 +1,5 @@
 
-| Course Name | Grant ID | Author | Fourth Header | Fifth Header | Sixth Header | Seventh Header | Eighth Header |
+| Course Name | Grant ID | Author | Length | Source File Location | Quiz ? | Quiz File Location | Last Maintained |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
