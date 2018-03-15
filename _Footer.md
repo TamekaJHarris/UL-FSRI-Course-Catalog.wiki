@@ -1,2 +1,3 @@
-JZ - Julie Zipperer
-TJH - Tameka J. Harris
+Acronyms:
+\JZ - Julie Zipperer
+\TJH - Tameka J. Harris
